@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw AFND downloads are not redistributed here (see DATA_NOTICE.md)
+data/afnd_*.csv
+data/alleles_clean.csv
+data/gene_diversity.csv
+data/backup_*/
+output/animated_map_last_frame.png

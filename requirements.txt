@@ -1,0 +1,12 @@
+# Steps 1 to 6
+requests
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+pyproj
+
+# Step 7 only (the animated map). cartopy is easiest through conda-forge,
+# and ffmpeg must be installed separately (brew install ffmpeg on macOS).
+cartopy

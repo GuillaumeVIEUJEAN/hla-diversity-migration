@@ -1,0 +1,8 @@
+step,value
+rows downloaded,108034
+rows at non-zero frequency,66178
+studies (population x locus),1860
+"studies with sum in (0.95, 1.05) and n >= 50",1514
+studies usable at 2 fields or more,1198
+studies after diaspora filter,877
+studies after named exclusions,873
