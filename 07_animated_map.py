@@ -80,7 +80,7 @@ END_LABELS = {"Europe": (56.0, 22.0, "Europe"), "Asia": (36.0, 110.0, "East Asia
 FOOTNOTE = (
     "The ribbon is the diversity the regression predicts at that distance, on the same scale as the dots.\n"
     "Populations appear in order of distance travelled, not in time. All are present-day; no ancient DNA.\n"
-    "Mercator, so land far from the equator looks larger than it is; distances are great-circle."
+    "Mercator, so land far from the equator looks larger than it is; distances are geodesic."
 )
 
 
